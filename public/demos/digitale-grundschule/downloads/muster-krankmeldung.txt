@@ -1,0 +1,9 @@
+﻿Muster für eine Krankmeldung
+Grundschule Sonnenwinkel · Beispieldokument
+
+Guten Morgen,
+
+mein Kind [Name], Klasse [Klasse], kann am [Datum] wegen Krankheit nicht am Unterricht teilnehmen.
+
+Viele Grüße
+[Name der erziehungsberechtigten Person]

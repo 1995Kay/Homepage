@@ -1,0 +1,43 @@
+﻿.campus { --ink: #25203b; --purple: #522d83; --lavender: #eee8ff; --line: #ded5ea; background: #faf8f4; color: var(--ink); min-height: 100vh; }
+.campus-wrap { width: min(100% - 2rem, 74rem); margin-inline: auto; }
+.campus-header, .campus-header nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.4rem; }
+.campus-header { justify-content: space-between; padding-block: 1.25rem; }
+.campus-header a { text-decoration: underline; text-underline-offset: .25em; }
+.campus-brand { display: flex; align-items: center; gap: .55rem; font-weight: 850; font-size: 1.2rem; }
+.campus-brand svg { color: var(--purple); }
+.campus-hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: stretch; background: var(--purple); color: white; border-radius: .75rem 3.5rem .75rem .75rem; overflow: hidden; }
+.campus-hero > div { align-self: center; padding: clamp(1.5rem, 5vw, 4.5rem); }
+.campus-hero h1 { font-size: clamp(3rem, 6vw, 5.6rem); font-weight: 850; letter-spacing: -.07em; line-height: .96; margin-block: .9rem 1.2rem; max-width: 9ch; }
+.campus-hero img { width: 100%; height: 100%; object-fit: cover; }
+.campus-button { display: inline-block; font-weight: 750; padding: .65rem 1rem; border-radius: .4rem; background: var(--purple); color: white; cursor: pointer; }
+.campus-button:hover { background: #3a205e; }
+.campus-hero .campus-button { margin-top: 1.25rem; background: #f9d277; color: #281c38; }
+.campus-hero .campus-button:hover { background: #ffe2a0; }
+.campus h2 { font-size: clamp(1.65rem, 4vw, 2.75rem); font-weight: 850; letter-spacing: -.035em; line-height: 1.1; margin-bottom: 1rem; }
+.campus h3 { font-weight: 800; }
+.campus-programs, .campus-forum { margin-block: clamp(2rem, 6vw, 4rem); scroll-margin-block: 1rem; }
+.campus-program-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr)); gap: .8rem; }
+.campus-program-grid article { background: white; border: 1px solid var(--line); border-top: .3rem solid var(--purple); padding: 1rem; border-radius: .5rem; }
+.campus-program-grid svg, .campus-forum-intro svg { color: var(--purple); margin-bottom: .65rem; }
+.campus-program-grid ul { list-style: disc; padding-inline-start: 1rem; margin-top: .5rem; }
+.campus-program-grid li + li { margin-top: .35rem; }
+.campus-forum { background: var(--lavender); padding: clamp(1rem, 4vw, 2.5rem); border-radius: 1rem; }
+.campus-forum-intro p { max-width: 62ch; }
+.campus-forum-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem 1.5rem; margin-top: 1.25rem; }
+.campus-forum form, .campus-reviews > li { background: white; border: 1px solid var(--line); padding: 1rem; border-radius: .65rem; }
+.campus-forum form { align-self: start; display: grid; gap: .75rem; }
+.campus-forum form label, .campus-filter { display: grid; gap: .35rem; font-weight: 650; }
+.campus-filter { max-width: 18rem; margin-bottom: .75rem; }
+.campus-forum :is(select, textarea) { width: 100%; background: #faf8ff; border: 1px solid #937bac; border-radius: .35rem; padding: .5rem; font-weight: 400; }
+.campus-reviews { display: grid; gap: .65rem; }
+.campus-reviews h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .6rem; }
+.campus-reviews small { font-size: .85rem; font-weight: 500; }
+.campus-reviews li p { overflow-wrap: anywhere; }
+.campus-reviews li p + p { margin-top: .4rem; }
+.campus-rating { color: #744700; letter-spacing: .07em; }
+.campus-footer { padding-block: 1.4rem; background: var(--ink); color: white; }
+.campus :focus-visible { outline: 2px solid #8254bf; outline-offset: 3px; }
+@media (max-width: 45rem) {
+  .campus-hero, .campus-forum-grid { grid-template-columns: 1fr; }
+  .campus-hero img { height: auto; }
+}

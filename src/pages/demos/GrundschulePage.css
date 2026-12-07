@@ -1,0 +1,48 @@
+﻿.school-demo { --blue: #163d77; --navy: #132d51; --sun: #ffda66; --paper: #f3f7fc; background: var(--paper); color: var(--navy); min-height: 100vh; }
+.school-wrap { width: min(100% - 2rem, 74rem); margin-inline: auto; }
+.school-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; min-height: 5rem; padding-block: 1rem; }
+.school-brand { display: flex; align-items: center; gap: .65rem; font-weight: 800; }
+.school-brand svg { box-sizing: content-box; padding: .5rem; border-radius: .65rem; background: var(--sun); }
+.school-header a, .school-download, .school-item summary { text-underline-offset: .22em; text-decoration: underline; }
+.school-hero { position: relative; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: stretch; background: #dceaff; border-radius: 2rem; overflow: hidden; }
+.school-hero-copy { align-self: center; padding: clamp(1.5rem, 5vw, 4.5rem); }
+.school-eyebrow { font-weight: 750; }
+.school-hero h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: .96; letter-spacing: -.065em; font-weight: 850; margin-block: 1rem; max-width: 10ch; }
+.school-hero img { width: 100%; height: 100%; min-height: 22rem; object-fit: cover; }
+.school-hero .school-button, .school-portal > .school-button { margin-top: 1.25rem; }
+.school-button { display: inline-block; padding: .7rem 1rem; background: var(--blue); color: white; font-weight: 750; border-radius: .65rem; cursor: pointer; }
+.school-button:hover { background: var(--navy); }
+.school-button:disabled { opacity: .65; cursor: default; }
+.school-shortcuts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .65rem; margin-block: 1rem 2rem; }
+.school-shortcuts a { display: flex; gap: .65rem; align-items: center; padding: .8rem; border-radius: .8rem; background: white; border: 1px solid #d6e2f1; font-weight: 700; }
+.school-shortcuts a:hover { background: #e5eeff; }
+.school-shortcuts svg { flex: 0 0 1.3rem; color: var(--blue); }
+.school-section { padding: clamp(1rem, 3vw, 2rem); background: white; border-radius: 1.25rem; border: 1px solid #d6e2f1; scroll-margin-block: 1rem; }
+.school-section h2 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.15; margin-bottom: .8rem; }
+.school-section h3 { font-weight: 750; }
+.school-section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; }
+.school-section-heading label { display: flex; align-items: center; gap: .5rem; margin-bottom: .8rem; font-weight: 650; }
+.school-section-heading select { border: 1px solid #7292bf; border-radius: .45rem; padding: .35rem .5rem; background: var(--paper); }
+.school-table { overflow-x: auto; }
+.school-table table { width: 100%; border-collapse: collapse; text-align: left; }
+.school-table :is(th, td) { white-space: nowrap; padding: .7rem .75rem; border-bottom: 1px solid #d6e2f1; }
+.school-table thead { background: var(--blue); color: white; }
+.school-table tbody tr:nth-child(even) { background: var(--paper); }
+.school-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem 2rem; }
+.school-portal { background: #fff3cc; border-color: #f1d589; }
+.school-portal-message { margin-top: 1rem; padding: 1rem; border-radius: .75rem; background: white; }
+.school-portal-message .school-button, .school-portal-message [role="status"]:not(:empty) { margin-top: .75rem; }
+.school-item { border-top: 1px solid #d6e2f1; padding-block: .8rem; }
+.school-item p { margin-block: .3rem; }
+.school-item summary { cursor: pointer; font-weight: 650; color: var(--blue); }
+.school-download { display: inline-flex; gap: .5rem; align-items: center; color: var(--blue); font-weight: 650; }
+.school-download svg { flex-shrink: 0; }
+.school-footer { padding-block: 1.5rem; background: var(--navy); color: white; }
+.school-demo :focus-visible { outline: 2px solid #135baf; outline-offset: 3px; }
+@media (max-width: 62rem) { .school-shortcuts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 44rem) {
+  .school-hero, .school-columns { grid-template-columns: 1fr; }
+  .school-hero img { min-height: 0; height: auto; }
+  .school-shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .school-shortcuts a { overflow-wrap: anywhere; }
+}

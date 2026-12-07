@@ -4,8 +4,30 @@ import BranchesPage from './pages/BranchesPage'
 import HandwerkShowcasePage from './pages/HandwerkShowcasePage'
 import HomePage from './pages/HomePage'
 import MaintenancePage from './pages/MaintenancePage'
+import BauCraftPage from './pages/demos/BauCraftPage'
+import ElektroSanPage from './pages/demos/ElektroSanPage'
+import WohnWerkPage from './pages/demos/WohnWerkPage'
+import PracticeDemoPage from './pages/demos/PracticeDemoPage'
+import { practices } from './pages/demos/practices'
+import GrundschulePage from './pages/demos/GrundschulePage'
+import KreativeGrundschulePage from './pages/demos/KreativeGrundschulePage'
+import WaldschulePage from './pages/demos/WaldschulePage'
+import CampusPage from './pages/demos/CampusPage'
+import StudentenportalPage from './pages/demos/StudentenportalPage'
 
 const router = createBrowserRouter([
+  { path: '/demos/digitale-grundschule', element: <GrundschulePage /> },
+  { path: '/demos/kreative-grundschule', element: <KreativeGrundschulePage /> },
+  { path: '/demos/waldschule', element: <WaldschulePage /> },
+  { path: '/demos/campus-lichtbogen', element: <CampusPage /> },
+  { path: '/demos/studentenportal', element: <StudentenportalPage /> },
+  ...practices.map((practice) => ({
+    path: `/demos/${practice.slug}`,
+    element: <PracticeDemoPage key={practice.slug} practice={practice} />,
+  })),
+  { path: '/demos/baucraft', element: <BauCraftPage /> },
+  { path: '/demos/wohnwerk', element: <WohnWerkPage /> },
+  { path: '/demos/elektrosan', element: <ElektroSanPage /> },
   {
     path: '/',
     element: <SiteLayout />,

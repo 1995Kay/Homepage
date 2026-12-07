@@ -1,0 +1,24 @@
+.creative-school {
+  background-image:
+    radial-gradient(circle at 3% 3%, #f6a8c6 0 7rem, transparent 7.1rem),
+    radial-gradient(circle at 98% 20%, #ffda7c 0 10rem, transparent 10.1rem),
+    radial-gradient(circle at 0% 85%, #c1b6ff 0 8rem, transparent 8.1rem);
+}
+
+.creative-school-heading {
+  font-family: "Segoe UI Rounded", "Trebuchet MS", sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .creative-school-float {
+    animation: creative-school-bob 3s ease-in-out infinite alternate;
+  }
+
+  .creative-school-note {
+    animation-delay: -1.5s;
+  }
+}
+
+@keyframes creative-school-bob {
+  to { transform: translateY(-0.45rem) rotate(9deg); }
+}
